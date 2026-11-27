@@ -26,7 +26,7 @@ norm lookup, a finished results table for the report.
 - Variant analysis instead of a rewrite: the proven Excel logic stays, extended minimally
 - 7 releases with user feedback, delivered as a ready-to-use installer
 
-VBA · Excel · C# / WPF · OOXML → [Project page (TEKO)](https://teko.ch/diplomarbeit/arbeit?thesisid=ea7eab9fce80b3bdd7b3e95a88df85d4)
+VBA · Excel · C# / WPF · OOXML → [Project page (TEKO)](https://teko.ch/technik/informatik-applikationsentwicklung/7675350)
 
 ---
 
