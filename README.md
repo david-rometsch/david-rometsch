@@ -36,7 +36,7 @@ VBA · Excel · C# / WPF · OOXML → [Project page (TEKO)](https://teko.ch/dipl
 |---|---|
 | [cubedave](https://github.com/david-rometsch/cubedave-fullstack-website) | full-stack web app, own 5-layer architecture, deployed with Docker |
 | [batch-processing](https://github.com/david-rometsch/batch-processing) | automated batch jobs with retry and dead-letter queue |
-| [sheet-transformation sidecar](https://github.com/david-rometsch/sheet-transformation-siedecar) | spreadsheet transformation as a sidecar container |
+| [sheet-transformation sidecar](https://github.com/david-rometsch/sheet-transformation-sidecar) | spreadsheet transformation as a sidecar container |
 | [csTimer fork](https://github.com/david-rometsch/cstimer-fork) | unknown codebase mapped with UML, feature added |
 
 ### How I work
