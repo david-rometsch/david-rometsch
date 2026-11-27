@@ -2,7 +2,7 @@
 
 **Solutions Developer** · connecting people and technology · Basel, Switzerland
 
-> *"Isn't there a simpler way?"* — the question behind most of my work.
+> *"Isn't there a simpler way?"* — this is the question behind my work.
 
 I analyse how people actually work, make the process visible, and design a
 solution that fits — then build and automate it myself. Code is my tool, not
